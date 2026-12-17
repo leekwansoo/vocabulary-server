@@ -43,6 +43,7 @@ for filename in (
     "vocabulary.txt",
     "app.py",
     "index.html",
+    "add_word.html",
 ):
     path = root / filename
     if path.is_file():

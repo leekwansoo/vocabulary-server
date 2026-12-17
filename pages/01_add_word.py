@@ -1,103 +1,10 @@
 import streamlit as st 
 from utils.word_functions import DEFAULT_CATEGORIES
 from utils.word_functions import DIFFICULTY_LEVELS
+from utils.word_functions import add_word_to_json, update_word_in_json
 import json
 import os
 
-def add_word_to_json(word_entry):
-    """
-    Add a new word entry to the vocabulary storage.
-    
-    Args:
-        word_entry (dict): Dictionary with word details
-    """
-    category = word_entry.get("category", "general")
-    difficulty_level = word_entry.get("difficulty", 1)
-    word = word_entry.get("word", "")
-    meaning = word_entry.get("meaning", "")
-    expressions = word_entry.get("expressions", [])
-    phrase = word_entry.get("phrase", "")
-    media = word_entry.get("media", "")
-    new_word_entry = {
-        "word": word,
-        "meaning": meaning,
-        "expressions": expressions,
-        "phrase": phrase,
-        "media": media,
-    }
-    if difficulty_level == 1:
-        json_file = "level1.json"
-    elif difficulty_level == 2:
-        json_file = "level2.json"
-    elif difficulty_level == 3:
-        json_file = "level3.json"
-    else:
-        st.error("Invalid difficulty level.")
-        return
-
-    with open(json_file, 'r+', encoding='utf-8') as f:
-        data = json.load(f)
-        category = word_entry.get("category", "general")
-        if category not in data:
-            data[category] = []
-
-        data[category].append(new_word_entry)
-        
-        # Write the updated data back to the JSON file
-        f.seek(0)
-        json.dump(data, f, ensure_ascii=False, indent=2)
-        f.truncate()
-
-def update_word_in_json(word_entry, original_file):
-    """
-    Update an existing word entry in the vocabulary storage.
-    
-    Args:
-        word_entry (dict): Dictionary with updated word details
-        original_file (str): The JSON file where the word is stored
-    """
-    word = word_entry.get("word", "")
-    category = word_entry.get("category", "general")
-    meaning = word_entry.get("meaning", "")
-    expressions = word_entry.get("expressions", [])
-    phrase = word_entry.get("phrase", "")
-    media = word_entry.get("media", "")
-    
-    try:
-        with open(original_file, 'r', encoding='utf-8') as f:
-            data = json.load(f)
-        
-        # Find and update the word in the appropriate category
-        word_found = False
-        for cat in data:
-            if isinstance(data[cat], list):
-                for i, entry in enumerate(data[cat]):
-                    if entry.get('word', '').lower() == word.lower():
-                        # Update the entry
-                        data[cat][i] = {
-                            "word": word,
-                            "meaning": meaning,
-                            "expressions": expressions,
-                            "phrase": phrase,
-                            "media": media,
-                        }
-                        word_found = True
-                        break
-            if word_found:
-                break
-        
-        if word_found:
-            # Write the updated data back to the JSON file
-            with open(original_file, 'w', encoding='utf-8') as f:
-                json.dump(data, f, ensure_ascii=False, indent=2)
-            return True
-        else:
-            st.error(f"Word '{word}' not found in {original_file}")
-            return False
-            
-    except Exception as e:
-        st.error(f"Error updating word: {str(e)}")
-        return False
 
 # Check if we're in edit mode
 edit_mode = st.session_state.get('edit_mode', False)

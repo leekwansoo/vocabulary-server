@@ -28,6 +28,7 @@
 <body>
   <header><h1>Vocabulary Builder</h1></header>
   <main>
+    <p><a href="/add_word">Add a word</a></p>
     <div class="controls">
       <label for="level">Learning level
         <select id="level">
@@ -175,6 +176,16 @@
           card.append(list);
         }
         addMedia(card, entry.media || entry.video);
+        if (["1", "2", "3"].includes(level.value)) {
+          const edit = document.createElement("button");
+          edit.type = "button";
+          edit.textContent = "Edit word";
+          edit.addEventListener("click", () => {
+            sessionStorage.setItem("editWord", JSON.stringify({ ...entry, original_level: Number(level.value) }));
+            window.location.href = "/add_word?edit=1";
+          });
+          card.append(edit);
+        }
         fragment.append(card);
       }
       wordsContainer.append(fragment);

@@ -1,25 +1,26 @@
 [
   {
-    "word": "Continent",
-    "meaning": "Very large area of land",
-    "phrase": "Asia is the largest continent in the world.",
+    "word": "Rain",
+    "meaning": "Water falling from clouds",
+    "phrase": "Plants need rain to grow big and strong.",
     "expressions": [
-      "Asia is the largest continent.",
-      "Visit every continent."
+      "It's going to rain.",
+      "Rain helps plants."
     ],
+    "video": "",
     "category": "geography",
-    "mailed_date": "2026-12-17T20:46:36.391833"
+    "mailed_date": "2026-12-18T05:52:19.321276"
   },
   {
-    "word": "Beautiful",
-    "meaning": "Pleasing to look at; attractive",
-    "phrase": "The sunset was beautiful over the calm lake.",
+    "word": "Organized",
+    "meaning": "Arranged in a neat and logical way",
+    "phrase": "Keep your desk organized for better productivity.",
     "expressions": [
-      "This is beautiful.",
-      "I like beautiful."
+      "This is organized.",
+      "I like organized."
     ],
-    "video": "media/20231115_아린탄천에서.mp4",
+    "video": "",
     "category": "general",
-    "mailed_date": "2026-12-17T20:46:36.391837"
+    "mailed_date": "2026-12-18T05:52:19.321282"
   }
 ]
