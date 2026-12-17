@@ -130,9 +130,9 @@ def delete_word_from_json(word_to_delete, json_file):
         return False
 
 def load_vocabulary_with_expressions(level):
-    """Load vocabulary from JSON files with expressions included"""
+    """Load vocabulary for integer or string levels, learned, or mailed."""
     import json
-    
+    # print(f"Loading vocabulary with expressions for level: {level}")
     if level in ["learned", "mailed"]:
         if level == "mailed":
             return load_mailed_words()
@@ -142,7 +142,8 @@ def load_vocabulary_with_expressions(level):
     script_dir = os.path.dirname(os.path.abspath(__file__))
     # Get the parent directory (project root)
     project_root = os.path.dirname(script_dir)
-    
+    print(f"Project root directory: {project_root}")
+    # print(f"Loading vocabulary with expressions for level: {level}")
     # Map level to filename with absolute path
     level_files = {
         1: os.path.join(project_root, "level1.json"),
@@ -150,9 +151,15 @@ def load_vocabulary_with_expressions(level):
         3: os.path.join(project_root, "level3.json")
     }
     
+    if isinstance(level, str) and level in ("1", "2", "3"):
+        level = int(level)
     filename = level_files.get(level)
-    print(f"Loading vocabulary from file: {filename}")
-    if not filename or not os.path.exists(filename):
+    print(f"Resolved filename for level {level}: {filename}")
+    if not filename:
+        print(f"Invalid vocabulary level: {level}")
+        return []
+    if not os.path.exists(filename):
+        print(f"Vocabulary file not found: {filename}")
         return []
     
     try:
@@ -167,8 +174,10 @@ def load_vocabulary_with_expressions(level):
                 word_entry['category'] = category
                 all_words.append(word_entry)
         
+        print(f"Loaded {len(all_words)} words for level {level}")
         return all_words
-    except (json.JSONDecodeError, FileNotFoundError):
+    except (json.JSONDecodeError, FileNotFoundError) as e:
+        print(f"Error loading vocabulary file {filename}: {e}")
         return []
 
 def load_vocabulary_from_file(file_path):

@@ -54,13 +54,15 @@ schtasks /query /?
 ## Solutions for keeping Streamlit running:
 
 ### Option 1: Using batch file (keeps terminal visible) - RECOMMENDED
-schtasks /create /tn "StreamlitApp" /tr "C:\Users\user2\Desktop\daily_vocabulary_service-main\run_streamlit.bat" /sc daily /st 20:50 /f
+schtasks /create /tn "DailyApp" /tr "C:\Users\user2\Desktop\daily_vocabulary_server\run_streamlit.bat" /sc daily /st 20:50 /f
 
 ### Option 2: Using cmd with /K flag + full path to file - SIMPLEST
-schtasks /create /tn "StreamlitApp" /tr "cmd /K C:\Users\user2\AppData\Local\Programs\Python\Python313\Scripts\streamlit.exe run C:\Users\user2\Desktop\daily_vocabulary_service-main\trigger.py" /sc daily /st 21:15 /f
+schtasks /create /tn "DailyApp" /tr "cmd /K C:\Users\user2\AppData\Local\Programs\Python\Python313\Scripts\streamlit.exe run C:\Users\user2\Desktop\daily_vocabulary_server\trigger.py" /sc daily /st 21:15 /f
 
 ### Option 3: Using PowerShell (keeps window open)
-schtasks /create /tn "StreamlitApp" /tr "powershell -NoExit -Command \"cd 'C:\Users\user2\Desktop\daily_vocabulary_service-main'; & 'C:\Users\user2\AppData\Local\Programs\Python\Python313\Scripts\streamlit.exe' run trigger.py\"" /sc daily /st 20:50 /f
+schtasks /create /tn "DailyApp" /tr "powershell -NoExit -Command \"cd 'C:\Users\user2\Desktop\daily_vocabulary_server'; & 'C:\Users\user2\AppData\Local\Programs\Python\Python313\Scripts\streamlit.exe' run trigger.py\"" /sc daily /st 20:50 /f
 
-### Original (terminal closes immediately - NOT RECOMMENDED)
-schtasks /create /tn "StreamlitApp" /tr "C:\Users\user2\AppData\Local\Programs\Python\Python313\Scripts\streamlit.exe run app.py" /sc daily /st 20:50  /f
+### Create a task with batch file
+
+schtasks /create /tn "DailyApp" /tr "C:\Users\user2\Desktop\daily_vocabulary_server\trigger_scheduler.bat" /sc daily /st 21:15 /f
+

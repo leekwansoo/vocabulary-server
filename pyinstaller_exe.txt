@@ -1,0 +1,2 @@
+
+uv run pyinstaller --clean --noconfirm windows.spec

@@ -1,0 +1,24 @@
+[project]
+name = "daily-vocabulary-server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi",
+    "gtts",
+    "httpx",
+    "openpyxl>=3.0.0",
+    "python-dotenv",
+    "pythonturtle",
+    "pyttsx3",
+    "requests",
+    "streamlit",
+    "tzdata",
+    "uvicorn",
+]
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.22.3",
+]

@@ -1,19 +1,10 @@
 # Daily Vocabulary Service - Scheduler Setup Guide
 
 ## Overview
-This document explains the PowerShell commands used to set up an automated scheduled task for the Daily Vocabulary Service. The task runs `task_handler.py` twice daily to send vocabulary emails to subscribers.
+This document explains the PowerShell commands used to set up an automated scheduled task for the Daily Vocabulary Service. The task runs `trigger.py` daily to send vocabulary emails to subscribers.
 
 ---
 
-## Initial Setup - Dependency Installation
-
-### Problem Encountered
-When first running `task_handler.py` on Python 3.13, the following errors occurred:
-1. Missing `pip` module in Python 3.13
-2. Missing `tzdata` package (required for timezone support on Windows)
-3. Missing other dependencies from `requirements.txt`
-
-### Solution Commands
 
 #### 1. Install pip for Python 3.13
 ```powershell
@@ -26,22 +17,15 @@ python -m pip install tzdata
 ```
 
 #### 3. Install all project dependencies
-```powershell
-python -m pip install streamlit fastapi uvicorn requests httpx gtts pythonturtle pyttsx3 openpyxl python-dotenv
-```
-
-**Note:** The `playsound` package was excluded due to compatibility issues with Python 3.13.
-
----
 
 ## Scheduled Task Configuration
 
 ### Current Setup
-- **Task Name:** `DailyVocabularyMailer`
-- **Frequency:** Twice daily (every 12 hours)
-- **Times:** 8:00 AM and 8:00 PM
+- **Task Name:** `DailyMailer`
+- **Frequency:** daily (every 24 hours)
+- **Times:** 08:00 AM
 - **Python Executable:** `C:\Users\user2\AppData\Local\Programs\Python\Python313\python.exe`
-- **Script Path:** `C:\Users\user2\Desktop\daily_vocabulary_service-main\task_handler.py`
+- **Script Path:** `C:\Users\user2\Desktop\daily_vocabulary_server\trigger.py.py`
 
 ### PowerShell Command to Create the Scheduled Task
 
@@ -49,7 +33,7 @@ python -m pip install streamlit fastapi uvicorn requests httpx gtts pythonturtle
 $action = New-ScheduledTaskAction `
     -Execute "C:\Users\user2\AppData\Local\Programs\Python\Python313\python.exe" `
     -Argument "task_handler.py" `
-    -WorkingDirectory "C:\Users\user2\Desktop\daily_vocabulary_service-main"
+    -WorkingDirectory "C:\Users\user2\Desktop\daily_vocabulary_server"
 
 $trigger1 = New-ScheduledTaskTrigger -Daily -At 8:00AM
 $trigger2 = New-ScheduledTaskTrigger -Daily -At 8:00PM
@@ -60,7 +44,7 @@ $settings = New-ScheduledTaskSettingsSet `
     -StartWhenAvailable
 
 Register-ScheduledTask `
-    -TaskName "DailyVocabularyMailer" `
+    -TaskName "DailyMailer" `
     -Action $action `
     -Trigger @($trigger1, $trigger2) `
     -Settings $settings `
@@ -73,33 +57,33 @@ Register-ScheduledTask `
 
 ### View Task Details
 ```powershell
-schtasks /query /tn "DailyVocabularyMailer" /fo LIST /v
+schtasks /query /tn "DailyMailer" /fo LIST /v
 ```
 
 ### Run Task Immediately (Manual Test)
 ```powershell
-schtasks /run /tn "DailyVocabularyMailer"
+schtasks /run /tn "DailyMailer"
 ```
 
 ### Delete the Scheduled Task
 ```powershell
-schtasks /delete /tn "DailyVocabularyMailer" /f
+schtasks /delete /tn "DailyMailer" /f
 ```
 
 ### Modify Task Schedule Time
 Change to run at 10:00 AM instead of 8:00 AM:
 ```powershell
-schtasks /change /tn "DailyVocabularyMailer" /st 10:00
+schtasks /change /tn "DailyMailer" /st 10:00
 ```
 
 ### Disable the Task
 ```powershell
-schtasks /change /tn "DailyVocabularyMailer" /disable
+schtasks /change /tn "DailyMailer" /disable
 ```
 
 ### Enable the Task
 ```powershell
-schtasks /change /tn "DailyVocabularyMailer" /enable
+schtasks /change /tn "DailyMailer" /enable
 ```
 
 ---
@@ -110,12 +94,10 @@ If you want to change back to running once per day at 9:00 AM:
 
 ```powershell
 # Delete existing task
-schtasks /delete /tn "DailyVocabularyMailer" /f
+schtasks /delete /tn "DailyMailer" /f
 
 # Create new task with single daily trigger
-schtasks /create /tn "DailyVocabularyMailer" `
-    /tr "C:\Users\user2\AppData\Local\Programs\Python\Python313\python.exe C:\Users\user2\Desktop\daily_vocabulary_service-main\task_handler.py" `
-    /sc daily /st 09:00 /f
+schtasks /create /tn "DailyMailer" /tr "C:\Users\user2\AppData\Local\Programs\Python\Python313\python.exe C:\Users\user2\Desktop\daily_vocabulary_server\trigger.py" /sc daily /st 09:00
 ```
 
 ---
@@ -182,17 +164,17 @@ After setting up the task:
 
 1. **Verify task creation:**
    ```powershell
-   schtasks /query /tn "DailyVocabularyMailer"
+   schtasks /query /tn "DailyMailer"
    ```
 
 2. **Test run manually:**
    ```powershell
-   schtasks /run /tn "DailyVocabularyMailer"
+   schtasks /run /tn "DailyMailer"
    ```
 
 3. **Check task result:**
    ```powershell
-   schtasks /query /tn "DailyVocabularyMailer" /fo LIST /v | Select-String "마지막 결과"
+   schtasks /query /tn "DailyMailer" /fo LIST /v | Select-String "마지막 결과"
    ```
    A result of `0` indicates success.
 

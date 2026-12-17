@@ -439,3 +439,197 @@
 2026-02-04 21:09:51,836 - INFO - Running in Streamlit mode
 2026-02-04 21:10:26,658 - INFO - === Vocabulary Viewer Trigger Completed ===
 
+2026-02-04 21:33:58,899 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-02-04 21:33:58,899 - INFO - Running in Streamlit mode
+2026-02-04 21:34:34,713 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-02-05 20:01:50,357 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-02-05 20:01:50,358 - INFO - Running in Streamlit mode
+2026-02-05 20:02:25,755 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-02-05 20:02:31,981 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-02-05 20:02:31,981 - INFO - Running in Streamlit mode
+2026-02-05 20:03:06,615 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-02-05 20:05:26,866 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-02-05 20:05:26,867 - INFO - Running in Streamlit mode
+2026-02-05 20:06:02,373 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-02-28 16:16:14,875 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-02-28 16:16:14,876 - INFO - Running in Streamlit mode
+2026-02-28 16:16:50,123 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-02-28 16:21:31,671 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-02-28 16:21:31,671 - INFO - Running in Streamlit mode
+2026-02-28 16:22:07,021 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-02-28 16:26:23,545 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-02-28 16:26:23,545 - INFO - Running in Streamlit mode
+2026-02-28 16:26:59,496 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-02-28 16:34:36,665 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-02-28 16:34:36,666 - INFO - Running in Streamlit mode
+2026-02-28 16:35:11,710 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-02-28 21:15:05,872 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-02-28 21:15:05,872 - INFO - Running in Streamlit mode
+2026-03-01 21:15:08,809 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-03-01 21:15:08,825 - INFO - Running in Streamlit mode
+2026-03-01 21:15:44,538 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-03-12 21:15:07,450 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-03-12 21:15:07,463 - INFO - Running in Streamlit mode
+2026-03-12 21:15:43,358 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-03-13 21:15:07,771 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-03-13 21:15:07,771 - INFO - Running in Streamlit mode
+2026-03-13 21:15:43,069 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-03-31 21:15:08,572 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-03-31 21:15:08,572 - INFO - Running in Streamlit mode
+2026-03-31 21:15:44,490 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-04-03 21:15:06,518 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-04-03 21:15:06,544 - INFO - Running in Streamlit mode
+2026-04-13 21:15:07,620 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-04-13 21:15:07,620 - INFO - Running in Streamlit mode
+2026-04-21 21:15:07,950 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-04-21 21:15:07,950 - INFO - Running in Streamlit mode
+2026-04-23 21:15:13,316 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-04-23 21:15:13,317 - INFO - Running in Streamlit mode
+2026-04-26 21:15:07,636 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-04-26 21:15:07,638 - INFO - Running in Streamlit mode
+2026-04-27 21:15:07,298 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-04-27 21:15:07,319 - INFO - Running in Streamlit mode
+2026-04-28 21:15:08,076 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-04-28 21:15:08,077 - INFO - Running in Streamlit mode
+2026-05-01 21:15:07,605 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-05-01 21:15:07,605 - INFO - Running in Streamlit mode
+2026-05-02 21:15:08,820 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-05-02 21:15:08,820 - INFO - Running in Streamlit mode
+2026-05-02 21:15:44,193 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-05-04 21:15:07,620 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-05-04 21:15:07,677 - INFO - Running in Streamlit mode
+2026-05-04 21:15:43,167 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-05-05 21:15:12,158 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-05-05 21:15:12,159 - INFO - Running in Streamlit mode
+2026-05-05 21:15:49,020 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-05-14 21:15:11,018 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-05-14 21:15:11,046 - INFO - Running in Streamlit mode
+2026-05-14 21:15:48,322 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-05-15 21:15:08,956 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-05-15 21:15:08,956 - INFO - Running in Streamlit mode
+2026-05-15 21:15:44,056 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-05-16 21:15:10,613 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-05-16 21:15:10,614 - INFO - Running in Streamlit mode
+2026-05-17 21:15:08,878 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-05-17 21:15:08,878 - INFO - Running in Streamlit mode
+2026-05-17 21:15:44,548 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-05-18 21:15:08,602 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-05-18 21:15:08,602 - INFO - Running in Streamlit mode
+2026-05-18 21:15:44,034 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-05-21 21:15:06,319 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-05-21 21:15:06,360 - INFO - Running in Streamlit mode
+2026-05-22 21:15:07,889 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-05-22 21:15:07,889 - INFO - Running in Streamlit mode
+2026-05-22 21:15:43,079 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-05-23 21:15:08,218 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-05-23 21:15:08,219 - INFO - Running in Streamlit mode
+2026-05-23 21:15:43,269 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-06-02 21:15:17,925 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-06-02 21:15:17,958 - INFO - Running in Streamlit mode
+2026-06-02 21:15:54,888 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-06-03 21:15:09,568 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-06-03 21:15:09,569 - INFO - Running in Streamlit mode
+2026-06-03 21:15:46,312 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-06-15 21:15:08,784 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-06-15 21:15:08,785 - INFO - Running in Streamlit mode
+2026-06-26 21:15:08,062 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-06-26 21:15:08,062 - INFO - Running in Streamlit mode
+2026-06-26 21:15:43,487 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-07-01 21:15:08,042 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-07-01 21:15:08,042 - INFO - Running in Streamlit mode
+2026-07-01 21:15:44,078 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-08-08 21:15:10,404 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-08-08 21:15:10,405 - INFO - Running in Streamlit mode
+2026-08-17 21:15:15,810 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-08-17 21:15:15,810 - INFO - Running in Streamlit mode
+2026-09-05 21:15:08,154 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-09-05 21:15:08,155 - INFO - Running in Streamlit mode
+2026-09-06 21:15:07,616 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-09-06 21:15:07,616 - INFO - Running in Streamlit mode
+2026-09-17 21:17:22,779 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-09-17 21:17:22,779 - INFO - Running in Streamlit mode
+2026-09-29 21:15:08,923 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-09-29 21:15:08,923 - INFO - Running in Streamlit mode
+2026-09-29 21:15:44,456 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-10-04 21:15:08,614 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-10-04 21:15:08,614 - INFO - Running in Streamlit mode
+2026-10-04 21:15:44,117 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-10-11 21:15:08,982 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-10-11 21:15:08,982 - INFO - Running in Streamlit mode
+2026-10-14 21:15:07,695 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-10-14 21:15:07,695 - INFO - Running in Streamlit mode
+2026-10-14 21:15:45,079 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-10-15 21:15:08,711 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-10-15 21:15:08,711 - INFO - Running in Streamlit mode
+2026-10-15 21:15:45,104 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-10-21 21:15:28,944 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-10-21 21:15:28,944 - INFO - Running in Streamlit mode
+2026-10-21 21:16:04,603 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-10-22 21:15:13,730 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-10-22 21:15:13,730 - INFO - Running in Streamlit mode
+2026-10-22 21:15:50,942 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-10-27 21:15:11,162 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-10-27 21:15:11,162 - INFO - Running in Streamlit mode
+2026-10-27 21:15:46,888 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-11-01 21:15:10,858 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-11-01 21:15:10,858 - INFO - Running in Streamlit mode
+2026-11-02 21:15:09,715 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-11-02 21:15:09,716 - INFO - Running in Streamlit mode
+2026-11-03 21:15:09,264 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-11-03 21:15:09,265 - INFO - Running in Streamlit mode
+2026-11-04 21:15:08,749 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-11-04 21:15:08,749 - INFO - Running in Streamlit mode
+2026-11-10 21:15:05,303 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-11-10 21:15:05,303 - INFO - Running in Streamlit mode
+2026-11-10 21:15:40,125 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-11-14 21:15:06,729 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-11-14 21:15:06,729 - INFO - Running in Streamlit mode
+2026-11-16 21:15:07,530 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-11-16 21:15:07,530 - INFO - Running in Streamlit mode
+2026-11-23 21:15:07,550 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-11-23 21:15:07,550 - INFO - Running in Streamlit mode
+2026-11-23 21:15:42,438 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-11-28 21:15:07,384 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-11-28 21:15:07,384 - INFO - Running in Streamlit mode
+2026-11-28 21:15:42,428 - INFO - === Vocabulary Viewer Trigger Completed ===
+
+2026-12-06 21:15:06,301 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-12-06 21:15:06,301 - INFO - Running in Streamlit mode
+2026-12-14 21:15:08,862 - INFO - === Vocabulary Viewer Trigger Started ===
+2026-12-14 21:15:08,863 - INFO - Running in Streamlit mode
+2026-12-14 21:15:44,362 - INFO - === Vocabulary Viewer Trigger Completed ===
+

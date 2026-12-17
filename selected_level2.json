@@ -1,24 +1,24 @@
 [
   {
-    "word": "Strategic",
-    "meaning": "Relating to long-term planning",
-    "phrase": "Strategic thinking helps businesses prepare for future challenges.",
+    "word": "Trade",
+    "meaning": "Exchange of goods between places",
+    "phrase": "International trade connects countries economically.",
     "expressions": [
-      "That's quite strategic.",
-      "This seems strategic."
+      "Trade benefits everyone.",
+      "Global trade increases."
     ],
-    "category": "business",
-    "mailed_date": "2026-02-02T21:09:16.687772"
+    "category": "geography",
+    "mailed_date": "2026-12-17T20:46:38.847392"
   },
   {
-    "word": "Procedure",
-    "meaning": "Series of steps to accomplish task",
-    "phrase": "Follow the safety procedure when handling chemicals.",
+    "word": "Democracy",
+    "meaning": "Government by the people",
+    "phrase": "Ancient Athens is considered birthplace of democracy.",
     "expressions": [
-      "Follow proper procedure.",
-      "The procedure is important."
+      "Democracy gives voice.",
+      "Protect democratic values."
     ],
-    "category": "science",
-    "mailed_date": "2026-02-02T21:09:16.687772"
+    "category": "history",
+    "mailed_date": "2026-12-17T20:46:38.847397"
   }
 ]

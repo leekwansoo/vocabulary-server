@@ -1,26 +1,25 @@
 [
   {
-    "word": "Organized",
-    "meaning": "Arranged in a neat and logical way",
-    "phrase": "Keep your desk organized for better productivity.",
+    "word": "Continent",
+    "meaning": "Very large area of land",
+    "phrase": "Asia is the largest continent in the world.",
     "expressions": [
-      "This is organized.",
-      "I like organized."
+      "Asia is the largest continent.",
+      "Visit every continent."
     ],
-    "video": "",
-    "category": "general",
-    "mailed_date": "2026-02-02T21:09:13.168603"
+    "category": "geography",
+    "mailed_date": "2026-12-17T20:46:36.391833"
   },
   {
-    "word": "Modern",
-    "meaning": "Relating to the present time",
-    "phrase": "The modern technology makes our lives easier.",
+    "word": "Beautiful",
+    "meaning": "Pleasing to look at; attractive",
+    "phrase": "The sunset was beautiful over the calm lake.",
     "expressions": [
-      "This is modern.",
-      "I like modern."
+      "This is beautiful.",
+      "I like beautiful."
     ],
-    "audio": "audio\\modern.wav",
+    "video": "media/20231115_아린탄천에서.mp4",
     "category": "general",
-    "mailed_date": "2026-02-02T21:09:13.168603"
+    "mailed_date": "2026-12-17T20:46:36.391837"
   }
 ]

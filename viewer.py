@@ -92,6 +92,9 @@ def view_trigger_standalone(number_of_words=3, hold_time=10):
     temp_dir = tempfile.mkdtemp(prefix="vocab_viewer_")
     html_files = []
     
+    # Create word directory for persistent HTML storage
+     
+    
     # Generate HTML file for each word
     for idx, word in enumerate(selected_words):
         print(f"Selected word {idx+1}/{len(selected_words)}: {word.get('word', '')}")
@@ -102,6 +105,13 @@ def view_trigger_standalone(number_of_words=3, hold_time=10):
         with open(html_file, 'w', encoding='utf-8') as f:
             f.write(html_content)
         html_files.append(html_file)
+        
+        # Also save to word directory for future use
+        word_name = word.get('word', f'word_{idx+1}')
+        persistent_html_file = os.path.join(word_dir, f"{word_name}.html")
+        with open(persistent_html_file, 'w', encoding='utf-8') as f:
+            f.write(html_content)
+        print(f"  → Saved to {persistent_html_file}")
     
     # Open each HTML file in browser with delay
     for idx, html_file in enumerate(html_files):
@@ -133,11 +143,23 @@ async def view_trigger(words=None, to_addr=None):
     )
     hold_time = 10  # seconds to hold each display
     
+    # Create word directory for persistent HTML storage
+    word_dir = os.path.join(os.path.dirname(__file__), "word")
+    os.makedirs(word_dir, exist_ok=True)
+    
     if selected_words:
         # Display all selected words sequentially
         for idx, word in enumerate(selected_words):
             print(f"Selected word {idx+1}/{len(selected_words)}: {word}")
             html_content = json_to_vocabulary_html(word)
+            
+            # Save to word directory for future use
+            word_name = word.get('word', f'word_{idx+1}')
+            persistent_html_file = os.path.join(word_dir, f"{word_name}.html")
+            with open(persistent_html_file, 'w', encoding='utf-8') as f:
+                f.write(html_content)
+            print(f"  → Saved to {persistent_html_file}")
+            
             # Use scrolling=True to allow iframe to scroll and enable autoplay
             st.components.v1.html(html_content, height=420, scrolling=True)
             time.sleep(hold_time)  # Display content for specified seconds
