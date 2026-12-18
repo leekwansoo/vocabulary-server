@@ -37,7 +37,6 @@ from utils.json_manager import (
     delete_word_from_file,
     update_word_audio,
 )
-from word_widget import create_word_widget, get_difficulty
 
 # Initialize directories
 initialize_media_directory()

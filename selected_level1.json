@@ -1,26 +1,26 @@
 [
   {
-    "word": "Rain",
-    "meaning": "Water falling from clouds",
-    "phrase": "Plants need rain to grow big and strong.",
+    "word": "Modern",
+    "meaning": "Relating to the present time",
+    "phrase": "The modern technology makes our lives easier.",
     "expressions": [
-      "It's going to rain.",
-      "Rain helps plants."
+      "This is modern.",
+      "I like modern."
     ],
-    "video": "",
-    "category": "geography",
-    "mailed_date": "2026-12-18T05:52:19.321276"
+    "audio": "audio\\modern.wav",
+    "category": "general",
+    "mailed_date": "2026-12-18T11:25:26.172800"
   },
   {
-    "word": "Organized",
-    "meaning": "Arranged in a neat and logical way",
-    "phrase": "Keep your desk organized for better productivity.",
+    "word": "Travel",
+    "meaning": "Go from one place to another",
     "expressions": [
-      "This is organized.",
-      "I like organized."
+      "I love to travel.",
+      "Travel broadens the mind."
     ],
-    "video": "",
-    "category": "general",
-    "mailed_date": "2026-12-18T05:52:19.321282"
+    "phrase": "Many people travel during summer vacation.",
+    "media": "",
+    "category": "travel",
+    "mailed_date": "2026-12-18T11:25:26.172807"
   }
 ]

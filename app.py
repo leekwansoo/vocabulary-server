@@ -28,7 +28,8 @@ from utils.json_manager import (
     delete_word_from_file,
     update_word_audio,
 )
-from word_widget import create_word_widget, get_difficulty
+from streamlit_word_widget import create_word_widget
+from word_widget import get_difficulty
 
 # Configure the app
 st.set_page_config(

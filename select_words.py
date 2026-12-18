@@ -35,7 +35,8 @@ from utils.json_manager import (
     filter_words_by_category,
     delete_word_from_file,
 )
-from word_widget import create_word_widget, get_difficulty
+from streamlit_word_widget import create_word_widget
+from word_widget import get_difficulty
 
 from database.subscriber_db import (
     add_subscriber,

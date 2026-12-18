@@ -17,6 +17,7 @@ Happy | Feeling joy and pleasure | Children are happy when they play with friend
 ridiculous | not smart | this comment is very ridiculous | general
 simplicity | simple way | Pursuing simplicity is new trend in design | general
 sample | pick up items randomly for testing quality of the product | the randomly selected samples go thru severe testing for good quality | general
+sympathy | have feelings of sorry | She has sympathy on her friends death in recent days | general
 Animal | A living creature that can move and eat | The zoo has many different animals from around the world. | science
 Energy | Power used to make things work | Solar panels collect energy from the sun. | science
 Weather | Conditions outside like rain or sunshine | Check the weather before planning outdoor activities. | science

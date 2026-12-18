@@ -18,6 +18,7 @@ for package in ("streamlit", "fastapi", "uvicorn", "pydantic", "starlette", "pyt
 hiddenimports += [
     "main",
     "word_widget",
+    "streamlit_word_widget",
     "video_play",
     "utils.word_functions",
     "utils.json_manager",

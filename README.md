@@ -14,6 +14,9 @@ Playback requires a browser with a locally installed English speech voice.
 The vocabulary API remains available at `/get_all_words/{level}` and its
 health check at `/health`.
 
+The Streamlit word-card renderer is in `streamlit_word_widget.py`; shared
+widget logic in `word_widget.py` does not depend on Streamlit.
+
 ## Build for Windows
 
 Build on Windows with Python 3.13 and [uv](https://docs.astral.sh/uv/):

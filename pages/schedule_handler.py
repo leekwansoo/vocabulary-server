@@ -48,11 +48,11 @@ from utils.json_manager import (
     filter_words_by_category,
     delete_word_from_file,
 )
-from word_widget import create_word_widget, get_difficulty
+from streamlit_word_widget import create_word_widget
+from word_widget import get_difficulty
 
 # Try to import keyring for secure credential storage; optional
 from utils.json_manager import load_mailed_words
-from word_widget import create_word_widget, get_difficulty
 from utils.subscriber_handler import display_subscriber, edit_subscriber
 from mailer import mail_trigger
 from viewer import view_trigger
